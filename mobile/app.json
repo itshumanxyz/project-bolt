@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "English Listening",
+    "slug": "english-listening-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.listeningpractice.english",
+      "permissions": [
+        "android.permission.INTERNET"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-speech",
+        {
+          "supportsBackgroundExecution": false
+        }
+      ]
+    ]
+  }
+}
